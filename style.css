@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Metrophobic&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Salsa&display=swap');
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+html{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body{
+  scroll-behavior: smooth;
+}
+.herofont {
+  font-family: "Playfair Display", serif;
+}
+.herotextfont {
+  font-family: "Metrophobic", sans-serif;
+}
+.thanksfont{
+    font-family: "Merienda", cursive;
+}
+.thankspara{
+    /* font-family: "Merienda", cursive; */
+    font-family: "Merriweather", serif;
+}
+.yellowchak, .pinkchak{
+  animation: spin-slow 15s linear infinite;
+}
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(365deg);
+  }
+}
+.salsafont{
+  font-family: "Salsa", sans-serif;
+}
+
+.diwali-button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  color: #fff;
+  font-size: 1.1rem;
+  background-image: linear-gradient(to right, #ffcc33, #ff6600);
+  box-shadow: 0 0 10px rgba(255, 105, 0, 0.5), 0 0 20px rgba(255, 183, 77, 0.7);
+}
+
+.diwali-button:hover {
+  background-image: linear-gradient(to right, #ff9966, #ff5e3a);
+  box-shadow: 0 0 15px rgba(255, 105, 0, 0.8), 0 0 30px rgba(255, 183, 77, 0.9);
+}
+
+.diwali-button .sparkle {
+  font-size: 1.2rem;
+  animation: sparkle 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+}
+.blessing-button {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  font-size: 1.1rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid #FFD700; /* Golden border */
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.6), 0 0 20px rgba(255, 215, 0, 0.8);
+  transition: all 0.3s ease;
+}
+
+.blessing-button a {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  color: inherit;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.blessing-button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: #ffc107;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.9), 0 0 30px rgba(255, 215, 0, 1);
+}
+
+.blessing-button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle, rgba(255, 223, 186, 0.4), transparent 60%);
+  transform: translate(-50%, -50%);
+  animation: glow 2s infinite ease-in-out;
+  border-radius: 50%;
+}
+
+@keyframes glow {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.8;
+  }
+}
